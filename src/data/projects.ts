@@ -38,7 +38,7 @@ export const projects: Project[] = [
       'A market-data dashboard that pulls live equity prices and overlays technical indicators, built to explore how far a lightweight charting stack can go without a heavyweight framework.',
     tags: ['Python', 'React', 'REST API'],
     image: '/images/projects/tradescope-project.png',
-    github: 'https://github.com/kaorishioyama/tradescope',
+    github: 'https://github.com/kaorishio15/tradescope',
     live: 'https://tradescope-rho.vercel.app/',
   },
   {
