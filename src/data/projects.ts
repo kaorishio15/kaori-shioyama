@@ -68,6 +68,19 @@ export const projects: Project[] = [
     live: 'https://technical-blog-nu.vercel.app/',
   },
   {
+    id: 'portfolio',
+    title: 'Personal Portfolio',
+    group: 'personal',
+    category: 'Portfolio',
+    year: '2026',
+    description:
+      'A personal portfolio website that showcases software and hackathon projects, leadership experience, and technical qualifications, with a responsive layout and a light and dark theme.',
+    tags: ['React', 'TypeScript', 'Vite'],
+    image: '/images/projects/portfolio-website.png',
+    github: 'https://github.com/kaorishio15/kaori-shioyama',
+    live: 'https://kaori-portfolio-website.vercel.app/',
+  },
+  {
     id: 'wingspan',
     title: 'Wingspan',
     group: 'hackathon',
